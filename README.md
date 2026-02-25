@@ -1,5 +1,6 @@
-## Hi there 👋
+## Hi there, I'm Théo ! 👋
 
+Currently in second year of chemistry at EPFL, I'm interested into computational chemistry and quantum technologies !
 <!--
 **TheoV19/TheoV19** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
