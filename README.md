@@ -5,7 +5,7 @@ Currently in second year of chemistry at EPFL, I'm interested in computational c
 ## Connect with me
 
 [![GitHub](https://img.shields.io/badge/GitHub-TheoV19-181717?logo=github)](https://github.com/TheoV19)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Théo_Vienne-0A66C2?logo=linkedin&logoColor=white)]([https://linkedin.com/in/YOUR-LINKEDIN](https://www.linkedin.com/in/théo-vienne-36a385327/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Théo_Vienne-0A66C2?logo=linkedin&logoColor=white)]([www.linkedin.com/in/théo-vienne-36a385327]
 
 📫 How to reach me: theo.vienne@epfl.ch
 <!--
