@@ -1,6 +1,6 @@
 ## Hi there, I'm Théo ! 👋
 
-Currently in second year of chemistry at EPFL, I'm interested in computational chemistry and quantum technologies! 👨‍🔬​👨‍💻​
+Currently in third year of chemistry at EPFL, I'm interested in computational chemistry and quantum technologies! 👨‍🔬​👨‍💻​
 
 ## Connect with me
 
